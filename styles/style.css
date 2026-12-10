@@ -10,14 +10,16 @@ body {
     padding: 0;
     background-color: var(--primary-color);
     color: var(--secondary-color);
-
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
 main {
     background-color: var(--primary-color);
     color: var(--secondary-color);
     padding: 2em;
-    height: 100vh;
+    flex: 1;
 }
 
 h1 {
@@ -40,7 +42,7 @@ nav {
     background-color: var(--secondary-color);
     color: var(--primary-color);
     display: flex;
-    flex-direction: center;
+    align-items: center;
 }
 
 nav>ul {
@@ -97,6 +99,59 @@ li>a:hover {
 
 }
 
+
+.recipe-card {
+    background-color: var(--secondary-color);
+    padding: 1em;
+    margin: 1em;
+    border-radius: 10px;
+    border-color: var(--accent1-color);
+    border-width: 6px;
+    border-style: outset;
+}
+
+.recipe-card * {
+    color: var(--primary-color);
+}
+
+.quantity {
+    display: flex;
+    font-weight: bold;
+    font-size: 1.25em;
+    align-items: center;
+}
+
+.quantity>* {
+    margin: 1em;
+}
+
+
+.ingredient-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.ingredient {
+    display: flex;
+}
+
+.ingredient>* {
+    margin: .5em;
+}
+
+#add-recipe {
+    background-color: var(--accent2-color);
+    color: var(--secondary-color);
+    padding: 1em;
+    border-top-left-radius: 100px;
+    border-bottom-right-radius: 100px;
+    border-color: var(--accent2-color);
+    border-width: 4px;
+    cursor: pointer;
+    margin-left: 75%;
+}
+
 footer {
     background-color: var(--accent1-color);
     color: var(--primary-color);
@@ -116,28 +171,11 @@ footer>a:hover {
     text-shadow: 1px 1px var(--primary-color);
 }
 
-.recipe-card {
+#about * {
     background-color: var(--secondary-color);
-    padding: 1em;
-    margin: 1em;
-    border-radius: 10px;
-    border-color: var(--accent1-color);
-    border-width: 6px;
-    border-style: outset;
-}
-
-.recipe-card * {
     color: var(--primary-color);
-}
-
-#add-recipe {
-    background-color: var(--accent2-color);
-    color: var(--secondary-color);
-    padding: 1em;
-    border-top-left-radius: 100px;
-    border-bottom-right-radius: 100px;
-    border-color: var(--accent2-color);
-    border-width: 4px;
-    cursor: pointer;
-    margin-left: 75%;
+    padding: 5em;
+    border-radius: 50%;
+    justify-self: center;
+    font-size: 1.5em;
 }

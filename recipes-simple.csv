@@ -1,0 +1,128 @@
+title,id,quantity,unit,type,ingredient_group,text
+Homemade Pancakes,homemade-pancakes,,,group,Ingredients,Ingredients
+Homemade Pancakes,homemade-pancakes,1,cup,ingredient,Ingredients,milk of your choice
+Homemade Pancakes,homemade-pancakes,1,,ingredient,Ingredients,egg
+Homemade Pancakes,homemade-pancakes,1,tablespoon,ingredient,Ingredients,sugar
+Homemade Pancakes,homemade-pancakes,1,tablespoon,ingredient,Ingredients,baking powder
+Homemade Pancakes,homemade-pancakes,1,cup,ingredient,Ingredients,flour (half white and half whole grain preferred)
+Homemade Pancakes,homemade-pancakes,,dash,ingredient,Ingredients,salt
+Homemade Pancakes,homemade-pancakes,,,group,Optional additions,Optional additions
+Homemade Pancakes,homemade-pancakes,,,ingredient,Optional additions,"fruit, such as blueberries or peaches, and nuts"
+Homemade Pancakes,homemade-pancakes,,,direction,,Mix all ingredients together in a bowl. Do not overmix.
+Homemade Pancakes,homemade-pancakes,,,direction,,"Preheat a lightly greased pan or griddle. When hot, pour in the batter and cook until the edges slightly brown and bubble. Flip and cook for a couple more minutes."
+Oat Blueberry Pancakes,oat-blueberry-pancakes,6,pancakes,yield,,Makes approximately 6 pancakes.
+Oat Blueberry Pancakes,oat-blueberry-pancakes,,,group,Ingredients,Ingredients
+Oat Blueberry Pancakes,oat-blueberry-pancakes,1,cup,ingredient,Ingredients,rolled oats
+Oat Blueberry Pancakes,oat-blueberry-pancakes,1/2,cup,ingredient,Ingredients,milk of choice
+Oat Blueberry Pancakes,oat-blueberry-pancakes,1,,ingredient,Ingredients,banana
+Oat Blueberry Pancakes,oat-blueberry-pancakes,1,tablespoon,ingredient,Ingredients,baking powder
+Oat Blueberry Pancakes,oat-blueberry-pancakes,1,tablespoon,ingredient,Ingredients,apple cider vinegar
+Oat Blueberry Pancakes,oat-blueberry-pancakes,1,tablespoon,ingredient,Ingredients,maple syrup
+Oat Blueberry Pancakes,oat-blueberry-pancakes,1,teaspoon,ingredient,Ingredients,vanilla extract
+Oat Blueberry Pancakes,oat-blueberry-pancakes,1/2,cup,ingredient,Ingredients,"blueberries, fresh or frozen"
+Oat Blueberry Pancakes,oat-blueberry-pancakes,1/4,cup,ingredient,Ingredients,"almonds, sliced"
+Oat Blueberry Pancakes,oat-blueberry-pancakes,1/4,cup,ingredient,Ingredients,whole grain flour (optional if gluten-free pancakes are not needed; makes them a little fluffier)
+Oat Blueberry Pancakes,oat-blueberry-pancakes,,dash,ingredient,Ingredients,salt
+Oat Blueberry Pancakes,oat-blueberry-pancakes,,,direction,,"In a high-speed blender or food processor, add all ingredients except the blueberries and nuts. Blend until a thick batter remains, then fold in the blueberries and nuts."
+Oat Blueberry Pancakes,oat-blueberry-pancakes,,,direction,,"Preheat a lightly greased pan over medium heat. Once hot, pour the batter into the pan. Cook until the edges start to brown and bubble, then flip and cook for another minute or two. Cook over a lower heat than for normal pancakes; these need more time than you think."
+Chicken Curry,chicken-curry,,,group,Ingredients,Ingredients
+Chicken Curry,chicken-curry,4,slices,ingredient,Ingredients,"bacon (or more, if preferred)"
+Chicken Curry,chicken-curry,1/4,cup,ingredient,Ingredients,chopped onion (the source family usually omits this for their kids)
+Chicken Curry,chicken-curry,1,clove,ingredient,Ingredients,"garlic, minced"
+Chicken Curry,chicken-curry,2,tablespoons,ingredient,Ingredients,flour
+Chicken Curry,chicken-curry,1,cup,ingredient,Ingredients,water
+Chicken Curry,chicken-curry,1,cup,ingredient,Ingredients,milk
+Chicken Curry,chicken-curry,3,tablespoons,ingredient,Ingredients,tomato paste
+Chicken Curry,chicken-curry,1/2,cup,ingredient,Ingredients,applesauce
+Chicken Curry,chicken-curry,3-4,teaspoons,ingredient,Ingredients,curry powder
+Chicken Curry,chicken-curry,2,teaspoons,ingredient,Ingredients,chicken bouillon
+Chicken Curry,chicken-curry,1/2,cup,ingredient,Ingredients,sour cream
+Chicken Curry,chicken-curry,1-2,cups,ingredient,Ingredients,"cubed chicken (or more, if preferred)"
+Chicken Curry,chicken-curry,,,group,For serving,For serving
+Chicken Curry,chicken-curry,,,ingredient,For serving,hot cooked rice
+Chicken Curry,chicken-curry,,,group,Optional condiments,Optional condiments
+Chicken Curry,chicken-curry,,,ingredient,Optional condiments,"fried potatoes, raisins, toasted coconut, chutney, diced peppers, almonds, cashews"
+Chicken Curry,chicken-curry,,,direction,,"Cook the bacon until crisp; drain, reserving 1 tablespoon of bacon drippings. If using pre-cooked bacon without enough drippings, add a bit of oil. Crumble the bacon and set aside."
+Chicken Curry,chicken-curry,,,direction,,Cook the chicken and dice.
+Chicken Curry,chicken-curry,,,direction,,"Blend the flour into the drippings, then stir in the milk until the flour is well mixed, like a white sauce. Stir in the water, applesauce, tomato paste, curry powder, and bouillon."
+Chicken Curry,chicken-curry,,,direction,,"Cook and stir the sauce until thickened and starting to boil. Add the chicken, bacon, and sour cream right before serving. Stir until heated, but do not boil again."
+Chicken Curry,chicken-curry,,,direction,,"Serve over hot cooked rice with optional condiments, if desired."
+Sourdough Bread,sourdough-bread,1,loaf,yield,,Recipe yield
+Sourdough Bread,sourdough-bread,,,group,For the levain,For the levain
+Sourdough Bread,sourdough-bread,20,g,ingredient,For the levain,sourdough starter discard (approximately)
+Sourdough Bread,sourdough-bread,50,g,ingredient,For the levain,flour
+Sourdough Bread,sourdough-bread,50,g,ingredient,For the levain,water
+Sourdough Bread,sourdough-bread,,,group,For the dough,For the dough
+Sourdough Bread,sourdough-bread,400,g,ingredient,For the dough,warm water (70-80 F)
+Sourdough Bread,sourdough-bread,500,g,ingredient,For the dough,flour (60% whole grain and 40% white preferred; a little rye may be included)
+Sourdough Bread,sourdough-bread,1,teaspoon,ingredient,For the dough,salt (approximately)
+Sourdough Bread,sourdough-bread,,,group,Optional additions (choose a combination),Optional additions (choose a combination)
+Sourdough Bread,sourdough-bread,,,ingredient,Optional additions (choose a combination),"sunflower seeds, flax seeds, pumpkin seeds, rolled oats, coconut, dates, Craisins, almonds, or other additions"
+Sourdough Bread,sourdough-bread,,,group,Optional seed combination,Optional seed combination
+Sourdough Bread,sourdough-bread,2,tablespoons,ingredient,Optional seed combination,flax seed
+Sourdough Bread,sourdough-bread,2,tablespoons,ingredient,Optional seed combination,sunflower seeds
+Sourdough Bread,sourdough-bread,2,tablespoons,ingredient,Optional seed combination,pumpkin seeds
+Sourdough Bread,sourdough-bread,,,group,Optional date and coconut combination,Optional date and coconut combination
+Sourdough Bread,sourdough-bread,1/3,cup,ingredient,Optional date and coconut combination,"dried dates, finely chopped"
+Sourdough Bread,sourdough-bread,1/3,cup,ingredient,Optional date and coconut combination,coconut
+Sourdough Bread,sourdough-bread,1/3,cup,ingredient,Optional date and coconut combination,oats
+Sourdough Bread,sourdough-bread,1,teaspoon,ingredient,Optional date and coconut combination,cardamom
+Sourdough Bread,sourdough-bread,,,group,Optional cranberry combination,Optional cranberry combination
+Sourdough Bread,sourdough-bread,1/3,cup,ingredient,Optional cranberry combination,Craisins
+Sourdough Bread,sourdough-bread,1/3,cup,ingredient,Optional cranberry combination,rolled oats
+Sourdough Bread,sourdough-bread,1/3,cup,ingredient,Optional cranberry combination,slivered almonds
+Sourdough Bread,sourdough-bread,,,ingredient,Optional cranberry combination,"cassia, if available"
+Sourdough Bread,sourdough-bread,,,direction,,Starter is the sourdough culture that you continually feed and discard. Levain is made with starter discard and used to make bread. Proofing means allowing dough to rise.
+Sourdough Bread,sourdough-bread,,,direction,,"To fold dough, grab one side in the bowl and stretch it up and over, rotate the bowl 90 degrees, and repeat until all four sides have been folded. After bulk proofing, shape the loaf; the source recommends watching a demonstration if needed."
+Sourdough Bread,sourdough-bread,,,direction,,"Starter maintenance: each day the starter is at room temperature, discard half and feed with equal parts flour and water. Discard can be used in recipes, refrigerated until enough accumulates, or thrown away. The source keeps a small starter and feeds it 1/8 cup water and 1/8 cup flour, with a 50/50 whole wheat and white flour blend."
+Sourdough Bread,sourdough-bread,,,direction,,"Two days before baking, remove the starter from the fridge in the morning. Discard half and feed it. That night, discard and feed again to reactivate it."
+Sourdough Bread,sourdough-bread,,,direction,,"One day before baking, in the morning, place approximately 20 g of starter discard in a bowl. Add 50 g flour and 50 g water to make the levain. Feed the remaining starter and refrigerate it if not baking again soon."
+Sourdough Bread,sourdough-bread,,,direction,,"That evening, when the levain is active and bubbly, add 400 g warm water and 500 g flour to the bowl with the levain. Mix well and let sit for 30-40 minutes."
+Sourdough Bread,sourdough-bread,,,direction,,"Mix in approximately 1 teaspoon salt and any optional additions. The optional combinations are alternatives, not a requirement to add every listed ingredient."
+Sourdough Bread,sourdough-bread,,,direction,,"Fold the dough every 30 minutes, for 3-4 rounds."
+Sourdough Bread,sourdough-bread,,,direction,,"Before bed, shape the loaf, put it in a bowl or banneton, place it in a plastic bag, and refrigerate."
+Sourdough Bread,sourdough-bread,,,direction,,"On baking day, preheat the oven to 450 F. If using a Dutch oven, place it in the oven to heat. Otherwise, use a baking sheet or preheated pizza stone."
+Sourdough Bread,sourdough-bread,,,direction,,"Dutch oven method: after the oven preheats, wait another 15 minutes. Carefully remove the Dutch oven and lower the dough into it using parchment paper. Cover and bake for 25 minutes. Remove the lid, lower the temperature to 400 F, and bake for another 15-20 minutes. Check the color after 15 minutes; look for a deep golden brown."
+Sourdough Bread,sourdough-bread,,,direction,,"Without a Dutch oven: place the dough on a baking sheet or preheated pizza stone, preferably on parchment paper. Bake at 450 F for 20 minutes, then lower to 400 F and bake for another 10-15 minutes, until deep golden brown."
+Sourdough Bread,sourdough-bread,,,direction,,Let the bread cool before cutting. The shaped dough can stay in the fridge for up to 36-48 hours before baking.
+Sourdough Pizza Dough,sourdough-pizza-dough,2,pizza crusts,yield,,Recipe yield
+Sourdough Pizza Dough,sourdough-pizza-dough,,,group,Ingredients,Ingredients
+Sourdough Pizza Dough,sourdough-pizza-dough,20,g,ingredient,Ingredients,oil (olive oil preferred)
+Sourdough Pizza Dough,sourdough-pizza-dough,100,g,ingredient,Ingredients,sourdough levain
+Sourdough Pizza Dough,sourdough-pizza-dough,380,g,ingredient,Ingredients,warm water
+Sourdough Pizza Dough,sourdough-pizza-dough,50,g,ingredient,Ingredients,whole wheat flour (white flour may be substituted)
+Sourdough Pizza Dough,sourdough-pizza-dough,450,g,ingredient,Ingredients,white flour
+Sourdough Pizza Dough,sourdough-pizza-dough,1,teaspoon,ingredient,Ingredients,salt
+Sourdough Pizza Dough,sourdough-pizza-dough,,,direction,,"Prepare an active levain as described in the Sourdough Bread recipe, then measure out 100 g for this dough."
+Sourdough Pizza Dough,sourdough-pizza-dough,,,direction,,"Mix all ingredients together, then fold every 30 minutes for a couple of hours."
+Sourdough Pizza Dough,sourdough-pizza-dough,,,direction,,The dough can be made at night and refrigerated in a covered bowl for up to 48 hours.
+Sourdough Pizza Dough,sourdough-pizza-dough,,,direction,,"When ready to bake, take the dough out and divide it in half. Using flour to prevent sticking, spread or roll out each half into a 12-14-inch pizza crust, depending on desired thickness."
+Sourdough Pizza Dough,sourdough-pizza-dough,,,direction,,"For a fairly thick crust, pre-bake the crust before putting on the toppings."
+Sourdough Pizza Dough,sourdough-pizza-dough,,,direction,,Bake at 450-500 F. The source does not specify a baking time.
+Orange Rolls,orange-rolls,,,group,Ingredients,Ingredients
+Orange Rolls,orange-rolls,1,bag,ingredient,Ingredients,"Rhodes rolls, frozen"
+Orange Rolls,orange-rolls,1/4,cup,ingredient,Ingredients,"melted butter, kept separate for dipping"
+Orange Rolls,orange-rolls,1/2,cup,ingredient,Ingredients,sugar
+Orange Rolls,orange-rolls,1,,ingredient,Ingredients,"orange, zest only"
+Orange Rolls,orange-rolls,,,direction,,Place the frozen Rhodes rolls in the fridge the night before baking.
+Orange Rolls,orange-rolls,,,direction,,"In the morning, when thawed, twist the rolls into knots."
+Orange Rolls,orange-rolls,,,direction,,Grease a muffin pan.
+Orange Rolls,orange-rolls,,,direction,,Mix the sugar and orange zest in a bowl.
+Orange Rolls,orange-rolls,,,direction,,"Dip each knot in butter, then the sugar mixture, and place in the pan."
+Orange Rolls,orange-rolls,,,direction,,Spray plastic wrap with oil and cover the rolls.
+Orange Rolls,orange-rolls,,,direction,,Let rise for 2-3 hours.
+Orange Rolls,orange-rolls,,,direction,,Bake at 350 F for 15-20 minutes.
+Tuna Truc,tuna-truc,,,group,Ingredients,Ingredients
+Tuna Truc,tuna-truc,1,6-oz can,ingredient,Ingredients,"tuna, drained (a can of chicken may be substituted)"
+Tuna Truc,tuna-truc,1,15-oz can,ingredient,Ingredients,"corn, drained"
+Tuna Truc,tuna-truc,1,12-oz bag,ingredient,Ingredients,pasta (penne preferred)
+Tuna Truc,tuna-truc,1,teaspoon,ingredient,Ingredients,garlic powder
+Tuna Truc,tuna-truc,2/3,cup,ingredient,Ingredients,mayonnaise
+Tuna Truc,tuna-truc,1,tablespoon,ingredient,Ingredients,Dijon mustard
+Tuna Truc,tuna-truc,,,ingredient,Ingredients,salt and black pepper
+Tuna Truc,tuna-truc,1-2,,ingredient,Ingredients,fresh tomatoes
+Tuna Truc,tuna-truc,,,direction,,Cook and drain the pasta.
+Tuna Truc,tuna-truc,,,direction,,Drain the tuna and corn and add them to the pasta.
+Tuna Truc,tuna-truc,,,direction,,"In a small bowl, mix the mayonnaise, mustard, garlic powder, salt, and pepper. Stir into the pasta."
+Tuna Truc,tuna-truc,,,direction,,Dice the tomatoes and add to the pasta before serving.
+Tuna Truc,tuna-truc,,,direction,,"For fresher leftovers, add the tomatoes to individual plates when serving rather than mixing them into the whole bowl. Tomatoes mixed into refrigerated leftovers can become soggy."

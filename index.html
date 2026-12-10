@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="styles/style.css">
+    <script src="scripts/index.js" defer></script>
 </head>
 
 <body>
@@ -22,13 +23,197 @@
     <main>
         <h1>Recicalc</h1>
         <section id="search">
-            <input type="text" placeholder="Search for recipes...">
+            <input id="sear-bar" type="text" placeholder="Search for recipes...">
             <button id="search-submit">Search</button>
+        </section>
+        <section id="recipes">
+            <section class="recipe-card">
+                <h2>Bean and corn tacos</h2>
+                <section class="quantity">
+                    <p>makes</p>
+                    <input type="number" min="0" step="1" value="8">
+                    <p>tacos</p>
+                </section>
+                <figure class="ingredient-list-box">
+                    <figcaption>For the beans</figcaption>
+                    <ul class="ingredient-list">
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>2</p>
+                            <p>tablespoons</p>
+                            <label>avocado oil</label>
+                        </li>
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>30</p>
+                            <p>oz</p>
+                            <label>canned pint beans drained</label>
+                        </li>
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>1</p>
+                            <p>packet</p>
+                            <label>taco seasoning</label>
+                        </li>
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <label>cilantro chopped, optional</label>
+                        </li>
+                    </ul>
+                    <figcaption>For the corn salad</figcaption>
+                    <ul class="ingredient-list">
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>15</p>
+                            <p>oz</p>
+                            <label>canned corn</label>
+                        </li>
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>1</p>
+                            <label>small red onion diced</label>
+                        </li>
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>1</p>
+                            <label>jalapeno diced, optional</label>
+                        </li>
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>2</p>
+                            <p>tablespoons</p>
+                            <label>cilantro chopped</label>
+                        </li>
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>1/2</p>
+                            <label>lime juiced</label>
+                        </li>
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>1/2</p>
+                            <p>teaspoons</p>
+                            <label>garlic salt</label>
+                        </li>
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>1</p>
+                            <p>teaspoons</p>
+                            <label>mayo</label>
+                        </li>
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>1</p>
+                            <p>tablespoons</p>
+                            <label>plain yogurt</label>
+                        </li>
+                    </ul>
+                </figure>
+                <figure class="ingredient-list-box">
+                    <figcaption>For the tacos</figcaption>
+                    <ul class="ingredient-list">
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>8</p>
+                            <p></p>
+                            <label>Corn tortillas heated</label>
+                        </li>
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>1</p>
+                            <p>head</p>
+                            <label>romaine chopped</label>
+                        </li>
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <label>pickled onions optional, for serving</label>
+                        </li>
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <label>lime wedges, cilantro, hot sauce, optional, for serving</label>
+                        </li>
+                    </ul>
+                </figure>
+
+                <figure>
+                    <figcaption>Directions</figcaption>
+                    <p>If making the pickled onions, prep them ahead of time and set aside.</p>
+                    <p>Heat the oil in a skillet and add the beans, taco seasoning and 1/2 cup of water. Bring to a
+                        boil, lower the heat and simmer for 10 minutes. If the beans start to dry out, you can add a
+                        little more water. Right before serving, add lime juice and a pinch of cilantro.</p>
+                    <p>Meanwhile, combine all of the corn salad ingredients in a bowl and toss to combine. Taste and
+                        adjust the seasonings as needed. Set aside.</p>
+                    <p>To assemble, layer each warm tortilla with romaine, corn salad, beans, pickled onions and more
+                        cilantro. Serve with lime wedges on the side.</p>
+                </figure>
+            </section>
+            <section class="recipe-card">
+                <h2>Ingredient Title</h2>
+                <section class="quantity">
+                    <p>makes</p>
+                    <input type="number" min="0" step="1">
+                    <p>units</p>
+                </section>
+                <figure class="ingredient-list-box">
+                    <figcaption>Ingredient List 1</figcaption>
+                    <ul class="ingredient-list">
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>number</p>
+                            <p>unit</p>
+                            <label>Ingredient 1</label>
+                        </li>
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>1.5</p>
+                            <p>cups</p>
+                            <label>white sugar</label>
+                        </li>
+                    </ul>
+                </figure>
+                <figure class="ingredient-list-box">
+                    <figcaption>Ingredient List 2</figcaption>
+                    <ul class="ingredient-list">
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>number</p>
+                            <p>unit</p>
+                            <label>Ingredient 1</label>
+                        </li>
+                        <li class="ingredient">
+                            <input type="checkbox">
+                            <p>1.5</p>
+                            <p>cups</p>
+                            <label>white sugar</label>
+                        </li>
+                    </ul>
+                </figure>
+
+                <figure>
+                    <figcaption>Directions</figcaption>
+                    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit ad dolore accusamus non, eiusmod labore.
+                        Elit aliquip consectetur iusto veniam dolor, deserunt in mollit culpa labore duis aliqua.
+                        Proident dolore est in do exercitation veniam est, sed anim ut. Ex qui anim laborum aliquip
+                        incididunt. Proident labore qui fugiat laboris enim nulla nulla.
+
+                        Commodo id nisi irure iusto commodo at odio, occaecat accusamus ad eiusmod exercitation. Ullamco
+                        nostrud consectetur consectetur sed sunt. Non odio lorem, odio pariatur incididunt quis proident
+                        laboris fugiat. Fugiat anim consequat voluptate incididunt iusto minim. Ullamco commodo nostrud
+                        non officia qui irure. Ut accusamus aliquip nisi eu dolor, exercitation nostrud velit nisi.
+                        Labore laboris amet duis exercitation iusto qui velit, aute aute iusto mollit consectetur
+                        nostrud.
+
+                        Fugiat quis labore, est excepteur vero eu excepteur ipsum elit minim iusto ipsum mollit.
+                        Exercitation pariatur labore sint vero id et eu ad. Dolore eiusmod amet ut duis nisi ullamco.
+                        Amet officia elit ea aute et sed qui ad. Sed fugiat aute est laborum excepteur aliqua, excepteur
+                        irure consectetur ut.</p>
+                </figure>
+            </section>
         </section>
     </main>
 
     <footer>
-        <a href="app-plan.html">app plan</a>
+        <a href="app-plan.html" target="_blank">app plan</a>
     </footer>
 </body>
 
